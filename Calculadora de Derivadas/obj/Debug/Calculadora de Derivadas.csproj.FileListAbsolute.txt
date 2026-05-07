@@ -1,0 +1,7 @@
+C:\Users\Lenovo\Documents\Visual Studio Proyectos\Calculadora de Derivadas\Calculadora de Derivadas\bin\Debug\Calculadora de Derivadas.exe.config
+C:\Users\Lenovo\Documents\Visual Studio Proyectos\Calculadora de Derivadas\Calculadora de Derivadas\bin\Debug\Calculadora de Derivadas.exe
+C:\Users\Lenovo\Documents\Visual Studio Proyectos\Calculadora de Derivadas\Calculadora de Derivadas\bin\Debug\Calculadora de Derivadas.pdb
+C:\Users\Lenovo\Documents\Visual Studio Proyectos\Calculadora de Derivadas\Calculadora de Derivadas\obj\Debug\Calculadora de Derivadas.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Documents\Visual Studio Proyectos\Calculadora de Derivadas\Calculadora de Derivadas\obj\Debug\Calculadora de Derivadas.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\Visual Studio Proyectos\Calculadora de Derivadas\Calculadora de Derivadas\obj\Debug\Calculadora de Derivadas.exe
+C:\Users\Lenovo\Documents\Visual Studio Proyectos\Calculadora de Derivadas\Calculadora de Derivadas\obj\Debug\Calculadora de Derivadas.pdb
